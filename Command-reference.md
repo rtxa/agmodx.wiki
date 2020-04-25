@@ -1,10 +1,10 @@
-# Commands
+## Commands
 
-## General
+### General
 
 * `help` — Lists and explains all commands in your console.
 * `aglistvotes` —
-* `variables` —
+* *(Not implemented)* `variables` —
 * *(Not implemented)* `timeout` — Call 1 minute timeout in matches.
 * *(Not implemented)* `ready/notready` — Set ready mode in arena.
 * `play_team <file.wav>` — Play wav files to your team m8's
@@ -23,11 +23,11 @@
 
 * `say_close` — Only teammates close to you receive your message. 
 
-## Admin
+### Admin
 * `agforcespectator <name or #userid>` — Force a player into spectator mode.
 * `agforceteamup <name or #userid> <teamname or #teamid>` — Force a player into a team.
 
-## Votes
+### Votes
 
 * `agstart` — Start a match.
 * `agallow` name — Allow a player into the match.
@@ -49,9 +49,9 @@
 * `ag_spectalk 1` — Allow spectators to talk to all.
 * *(Not implemented)* `ag_spec_team_only 0` — Limit spectators to their team only.
 
-# Command variables
+## Console variables
 
-## General
+### General
 * **(New)** `sv_ag_hud_color "230 230 0"` — Changes the color of AG Hud.
 * `sv_ag_allowed_gamemodes "ffa;tdm;arena;arcade;sgbow;instagib"` — The allowed gamemodes. Set this in startup_server.cfg.
 * `sv_ag_max_spectators 10` — Max spectators allowed.
@@ -61,7 +61,7 @@
 * *(Not implemented)* `sv_ag_spawn_volume 0.5` — respawn sound volume. The default value is half the regular value.
 * *(Not implemented)* `sv_ag_allow_timeout 1` — Allow players calling timeout when playing a match. 
 
-## Votes
+### Votes
 * **(New)** `sv_ag_vote_duration 30` — Duration of vote.
 * **(New)** `sv_ag_vote_oldstyle 0` — Sets the style of the vote. Old style (text vote) or the new style (HUD vote).
 * `sv_ag_allow_vote 1` — Allow voting.

@@ -1,5 +1,6 @@
 - **General**
   - [Home page](https://github.com/rtxa/agmodx/wiki)
+  - [Version History (Changelog)]()
 - **Server**
   - [Command reference](https://github.com/rtxa/agmodx/wiki/command-reference)
-  - [Server API](https://github.com/rtxa/agmodx/wiki/Server-API)
+  - [Server API]()

@@ -1,8 +1,10 @@
-# CMDs
+# Commands
 
 ## General
 
 * `help` — Lists and explains all commands in your console.
+* `aglistvotes` —
+* `variables` —
 * *(Not implemented)* `timeout` — Call 1 minute timeout in matches.
 * *(Not implemented)* `ready/notready` — Set ready mode in arena.
 * `play_team <file.wav>` — Play wav files to your team m8's
@@ -19,7 +21,11 @@
   * %P — Long jump status.
   * %F — Flag status.
 
-* `say_close` — Only team m8's close to you receive your message. 
+* `say_close` — Only teammates close to you receive your message. 
+
+## Admin
+* `agforcespectator <name or #userid>` — Force a player into spectator mode.
+* `agforceteamup <name or #userid> <teamname or #teamid>` — Force a player into a team.
 
 ## Votes
 
@@ -43,7 +49,7 @@
 * `ag_spectalk 1` — Allow spectators to talk to all.
 * *(Not implemented)* `ag_spec_team_only 0` — Limit spectators to their team only.
 
-# CVars
+# Command variables
 
 ## General
 * **(New)** `sv_ag_hud_color "230 230 0"` — Changes the color of AG Hud.
@@ -59,7 +65,7 @@
 * **(New)** `sv_ag_vote_duration 30` — Duration of vote.
 * **(New)** `sv_ag_vote_oldstyle 0` — Sets the style of the vote. Old style (text vote) or the new style (HUD vote).
 * `sv_ag_allow_vote 1` — Allow voting.
-* `sv_ag_vote_setting 1` — Vote ag_xxx ettings.
+* `sv_ag_vote_setting 1` — Vote ag_xxx settings.
 * `sv_ag_vote_gamemode 1` — Allow gamemode switching. This is limited with the sv_ag_allowed_gamemodes variable
 * `sv_ag_vote_kick 0` — Allow voting a kick.
 * *(Not implemented)* `sv_ag_vote_admin 0` — Allow voting an admin.
@@ -71,3 +77,4 @@
 * `sv_ag_vote_mp_timelimit_high 1440` — Highest timelimit to vote on.
 * `sv_ag_vote_mp_fraglimit_low 0` — Lowest fraglimit to vote on.
 * `sv_ag_vote_mp_fraglimit_high 999` — Highest fraglimit to vote on.
+

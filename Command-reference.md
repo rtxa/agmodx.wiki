@@ -1,7 +1,6 @@
 ## Commands
 
 ### ☰ General
-
 * **New!** `say settings` or `settings` — Shows server settings.
 * `help` — Lists and explains all commands in your console.
 * `aglistvotes` — List available votes.
@@ -34,14 +33,25 @@
 *All gamemodes (TDM, Arena, etc.) are included in the admin command list.*
 
 ### ☰ Votes
-
+* **New!** `mp_falldamage`— No information.
+* **New!** `mp_bunnyhop`— No information.
+* **new!** `mp_footsteps`— No information.
+* **New!** `mp_forcerespawn`— No information.
+* **New!** `mp_flashlight`— No information.
 * `agstart` — Start a match.
 * `agallow` name — Allow a player into the match.
 * `agpause` — Pause server.
 * `agnextmap` (map) — Set next map.
 * `agnextmode` (mode) — Set next mode.
-* `ag_spectalk 1` — Allow spectators to talk to all.
-* *Not Implemented* `ag_spec_team_only 0` — Limit spectators to their team only.
+* `ag_spectalk <0-1>` — Allow spectators to talk to all.
+* `mp_timelimit` — No information.
+* `mp_friendlyfire` — No information.
+* `mp_weaponstay` — No information.
+* `mp_fraglimit` — No information.
+* `ag_gauss_fix` — No information.
+* `ag_rpg_fix` — No information.
+* `sv_maxspeed` — No information.
+* *Not Implemented* `agadmin` — No information.
 
 *All gamemodes (TDM, Arena, etc.) are included in the vote list.*
 
@@ -50,12 +60,14 @@
 ### ☰ General
 * **New!** `sv_ag_hud_color "230 230 0"` — Changes the color of AG Hud.
 * `sv_ag_allowed_gamemodes "ffa;tdm;arena;arcade"` — The allowed gamemodes. Set this in startup_server.cfg.
-* `sv_ag_max_spectators 10` — Max spectators allowed.
+* `sv_ag_max_spectators 32` — Max spectators allowed.
 * `sv_ag_start_minplayers 2` — Minimum amount of players to allow match with agstart command.
+* `ag_spectalk` — Allow spectators to talk to all.
 * *Not Implemented* `sv_ag_pure 1` — 0 is regular spike and wallhack check. 1 adds checks so that standard models are the same as the servers (aimbot protection), it also adds the variable checker.
 * *Not Implemented* `sv_ag_show_gibs 1` — Show dead bodies.
 * *Not Implemented* `sv_ag_spawn_volume 0.5` — respawn sound volume. The default value is half the regular value.
-* *Not Implemented* `sv_ag_allow_timeout 1` — Allow players calling timeout when playing a match. 
+* *Not Implemented* `sv_ag_allow_timeout 1` — Allow players calling timeout when playing a match.
+* *Not Implemented* `ag_spec_team_only 0` — Limit spectators to their team only.
 
 ### ☰ Votes
 * **New!** `sv_ag_vote_duration 30` — Duration of vote.

@@ -1,12 +1,12 @@
 ## Commands
 
 ### ☰ General
-* **New!** `say settings` or `settings` — Shows server settings.
+* **New!** `say settings` or `settings` — Show server settings.
 * `help` — Lists and explains all commands in your console.
 * `aglistvotes` — List available votes.
 * `play_team <file.wav>` — Play wav files to your team m8's
 * `play_close <file.wav>` — Play wav files to your team m8's close to you.
-* `dropitems` or drop flag — Drop flag in CTF mode.
+* `dropitems` or `drop flag` — Drop flag in CTF mode.
 * `say_close` — Only teammates close to you receive your message. 
 * `say, say_team` command enhancements:
   * `%H` — Health.
@@ -15,6 +15,8 @@
   * `%W` — Weapon.
   * `%Q` — Ammo.
   * `%P` — Long jump status.
+  * `%D` — Death location.
+  * `%S` — Score.
   * `%F` — Flag status.
 * *Not Implemented* `customtimer` (seconds) — Shows countdown for the amount of seconds.
 * *Not Implemented* `variables` — Server variable list.
@@ -74,7 +76,7 @@
 * **New!** `sv_ag_vote_oldstyle 0` — Sets the style of the vote. Old style (text vote) or the new style (HUD vote).
 * `sv_ag_allow_vote 1` — Allow voting.
 * `sv_ag_vote_setting 1` — Vote ag_xxx settings.
-* `sv_ag_vote_gamemode 1` — Allow gamemode switching. This is limited with the sv_ag_allowed_gamemodes variable
+* `sv_ag_vote_gamemode 1` — Allow gamemode switching. This is limited with the sv_ag_allowed_gamemodes variable.
 * `sv_ag_vote_kick 0` — Allow voting a kick.
 * `sv_ag_vote_map 1` — Allow map voting.
 * `sv_ag_vote_start 1` — Allow agstart/agkick.
@@ -85,4 +87,3 @@
 * `sv_ag_vote_mp_fraglimit_low 0` — Lowest fraglimit to vote on.
 * `sv_ag_vote_mp_fraglimit_high 999` — Highest fraglimit to vote on.
 * *Not Implemented* `sv_ag_vote_admin 0` — Allow voting an admin.
-

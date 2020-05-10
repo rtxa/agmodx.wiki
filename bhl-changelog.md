@@ -1,0 +1,41 @@
+## Features
+- Remove deployed satchels on: death, disconnect, entering spectator mode and any other case where all weapons are stripped, even if not carry satchels control (dropped after deploying).
+- Server now take into account client setting for auto weapon switching (cl_autowepswitch setinfo field).
+- Don't execute servercfgfile on map change.
+- Fixed StartDeathCam function. Now player will nicely overlook area after a death.
+- Fullupdate command flood check. No more then 2 commands within 5 second are allowed.
+- Allow unstuck from a satchel, for example if player spawns on it.
+- Added "welcome cam" mode - player is put in semi-spectator mode on connect and can exit from it with +attack command.
+- Change: Do 10000 damage on team switching instead of 900. This could be needed for some mods that sets more then 100 health to players.
+
+## Fixes
+- Fixed bug with standing corpses and make dead player not solid so it will not lag other players passing over it.
+- Fixed server crash when one player use tank that is used by other player doesn't having a weapon.
+-  Fixed bug for death notice when there is no inflictor.
+- Fixed bug with non stopping move sound if door was blocked and returned back.
+- Prevent "kill" command if client is already dead (for example in death cam mode) or is in spectator mode.
+- Fixed egon beam in first person spectator mode to go from weapon viewmodel (server-side change for all client types).
+- Fixed fullupdate command to resend HideHUD, FOV, CurrentWeapon and Ammo info.
+- Fixed bug with satchels: when all satchel deployed and player standing on new ones for pickup, explode and after pickup you can't select satchels because satchels weapon is delayed stripped from player.
+- Fixed anti-flood, not it will work when game is paused.
+- Fixed chat flood control. Now it will check in burst mode: 3 messages within 0.5 sec with penalty of 2 seconds.
+- Fixed model name checking and diverses exploits:
+  - Preventing client crash on malformed model name.
+  - Checks model name set by player for incorrect characters like: <>:;%?*"|/\ and empty model name.
+  - Prevent different invisible model bug usages.
+- Fixed fast repeating sound of empty reload of rpg on +attack holding.
+- Fixed delay on primary attack with empty rpg launcher.
+- Fix to don't show rpg laser spot when reloading.
+- Removed server fps dependence for CBaseToggle objects, like func_door, func_plat and etc. Fixes stuck in lifts on high server fps.
+- Fixed respawn fps dependence with mp_respawn_fix and mp_respawn_delay.
+- Fixed exploit with locations in chat.
+- Redone fix of bug with non stopping move sound if door was blocked and returned back: Do not stop a sound, but just do not start a new sound.
+- Added player attack animation on primary shot from shotgun.
+- Fixed bug with crossbow bolt when it continue to move after hit some entity which doesn't take damage and explode in some other point.
+- Fixed tripmine big viewmodel bug when weapon prediction is turned off.
+- Fixed stick to floor when moving upward in spectator mode.
+- All four kinds of stationary weapons now do damage by means of using player, so they do add kills and respects mp_friendlyfire cvar. Same for explosive objects.
+- Fixed bug with explosions and breakable objects when there is no attacker.
+- Fixed repeating switching between gauss and egon when no ammo.
+- Remove think of weapon in touch event, preventing bug with further materialize and secondary attach. Also removes repeating thinking of weapons gave by default.
+- Corrected precache model for a satchel, item_healthkit and ammo_9mmbox.

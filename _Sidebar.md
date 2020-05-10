@@ -1,6 +1,7 @@
 - **General**
   - [Home page](https://github.com/rtxa/agmodx/wiki)
   - [~Version History (Changelog)~](https://github.com/rtxa/agmodx/wiki/agmodx-changelog)
+  - [BHL Features and Fixes](https://github.com/rtxa/agmodx/wiki/BugfixedHL-Features-and-Fixes)
 - **Server**
   - [Command reference](https://github.com/rtxa/agmodx/wiki/command-reference)
   - [Gamemode command reference](https://github.com/rtxa/agmodx/wiki/gamemode-command-reference)

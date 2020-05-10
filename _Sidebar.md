@@ -1,6 +1,7 @@
 - **General**
   - [Home page](https://github.com/rtxa/agmodx/wiki)
-  - [Version History (Changelog)]()
+  - [~Version History (Changelog)~](https://github.com/rtxa/agmodx/wiki/agmodx-changelog)
 - **Server**
   - [Command reference](https://github.com/rtxa/agmodx/wiki/command-reference)
-  - [Server API]()
+  - [Gamemode command reference](https://github.com/rtxa/agmodx/wiki/gamemode-command-reference)
+  - [~Server API~]()

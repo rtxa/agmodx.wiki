@@ -97,5 +97,5 @@
 * `sv_ag_dmg_tripmine 150`
 * `sv_ag_dmg_m203 100`
 * *Deprecated* `sv_ag_dmg_egon_narrow 10` — Ignored. This cvar is only used in singleplayer.
-* *Deprecated* `sv_ag_dmg_bolts` — Not working. Leaved only for compatibility reasons.
-* *Deprecated* `sv_ag_dmg_crossbow` — Not working. Leaved only for compatibility reasons.
+* *Deprecated* `sv_ag_dmg_bolts` — Non-Functional. Leaved only to notify is deprecated.
+* *Deprecated* `sv_ag_dmg_crossbow` — Non-Functional. Leaved only to notify is deprecated.
